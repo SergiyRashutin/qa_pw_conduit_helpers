@@ -21,7 +21,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 
-test('Add the tag for the existing article with tags', 
+test('Remove an article tag for the existing article with tag', 
   async ({ page }) => {
   await viewArticlePage.clickEditArticleButton();
   await page.waitForURL(/\/editor\//);
