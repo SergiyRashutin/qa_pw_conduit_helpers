@@ -5,7 +5,6 @@ import { signUpUser } from '../../src/ui/actions/auth/signUpUser';
 import { createNewArticle } from '../../src/ui/actions/article/createNewArticle';
 import { ViewArticlePage } from '../../src/ui/pages/article/ViewArticlePage';
 import { CreateArticlePage } from '../../src/ui/pages/article/CreateArticlePage';
-import { vi } from '@faker-js/faker';
 
 let createArticlePage;
 let article;
